@@ -1,0 +1,2 @@
+
+(gtk_simple:8351): Gtk-WARNING **: 21:14:39.949: Unable to acquire session bus: Cannot autolaunch D-Bus without X11 $DISPLAY

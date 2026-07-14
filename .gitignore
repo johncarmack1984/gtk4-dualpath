@@ -1,0 +1,10 @@
+/dualpath-harness/target
+.DS_Store
+
+# local working notes, not part of the published artifact
+dualpath-findings-2026-07-14.md
+
+# Local Claude Code config
+CLAUDE.md
+CLAUDE.local.md
+.claude/

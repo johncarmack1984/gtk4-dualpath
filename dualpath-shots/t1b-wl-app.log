@@ -1,0 +1,4 @@
+
+thread 'main' (8464) panicked at examples/simple.rs:47:8:
+called `Result::unwrap()` on an `Err` value: WaylandNotSupported
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace

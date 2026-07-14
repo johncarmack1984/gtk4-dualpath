@@ -1,0 +1,168 @@
+[2m2026-07-14T21:36:23.684008Z[0m [33m WARN[0m [2mwinit_x11::xdisplay[0m[2m:[0m error setting XSETTINGS; Xft options won't reload automatically
+[2m2026-07-14T21:36:23.684416Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Starting to send user event every second
+[2m2026-07-14T21:36:23.685355Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Loading cursor assets
+[2m2026-07-14T21:36:23.685609Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ready to create surfaces
+[2m2026-07-14T21:36:23.685627Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Monitors information
+[2m2026-07-14T21:36:23.685654Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Primary monitor: screen (screen)
+[2m2026-07-14T21:36:23.685666Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   1280x800
+[2m2026-07-14T21:36:23.685676Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   Position: 0,0
+[2m2026-07-14T21:36:23.685685Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   Scale factor: 1
+[2m2026-07-14T21:36:23.685695Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   Available modes (width x height x bit-depth):
+[2m2026-07-14T21:36:23.685705Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m     1280x800
+[2m2026-07-14T21:36:23.698495Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Theme: Light
+[2m2026-07-14T21:36:23.698546Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 800, height: 600 }
+[2m2026-07-14T21:36:23.698588Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Created new window with id=187651292130576
+[2m2026-07-14T21:36:23.698604Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Keyboard bindings:
+[2m2026-07-14T21:36:23.698615Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+Q          - CloseWindow (Close window)
+[2m2026-07-14T21:36:23.698626Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+H          - PrintHelp (Print help)
+[2m2026-07-14T21:36:23.698635Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Shift+F          - ToggleAnimatedFillColor (Toggle animated fill color)
+[2m2026-07-14T21:36:23.698645Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+F          - ToggleFullscreen (Toggle fullscreen)
+[2m2026-07-14T21:36:23.698654Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+D          - ToggleDecorations (Toggle decorations)
+[2m2026-07-14T21:36:23.698663Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+L          - CycleCursorGrab (Cycle through cursor grab mode)
+[2m2026-07-14T21:36:23.698671Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+P          - ToggleResizeIncrements (Use resize increments when resizing window)
+[2m2026-07-14T21:36:23.698683Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+R          - ToggleResizable (Toggle window resizable state)
+[2m2026-07-14T21:36:23.698694Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+R          - RequestResize (Request a resize)
+[2m2026-07-14T21:36:23.698702Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Shift+R          - ToggleContinuousRedraw (Toggle continuous redraw)
+[2m2026-07-14T21:36:23.698714Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+Ctrl+M          - DumpMonitors (Dump monitor information)
+[2m2026-07-14T21:36:23.698725Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+M          - ToggleMaximize (Maximize)
+[2m2026-07-14T21:36:23.698736Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+M          - Minimize (Minimize)
+[2m2026-07-14T21:36:23.698745Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+N          - CreateNewWindow (Create new window)
+[2m2026-07-14T21:36:23.698754Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+C          - NextCursor (Advance the cursor to the next value)
+[2m2026-07-14T21:36:23.698764Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+C          - NextCustomCursor (Advance custom cursor to the next value)
+[2m2026-07-14T21:36:23.698773Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+Z          - ToggleCursorVisibility (Hide cursor)
+[2m2026-07-14T21:36:23.698782Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m K          - SetTheme(None) (Change to the system theme)
+[2m2026-07-14T21:36:23.698805Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Super+K          - SetTheme(Some(Light)) (Change to a light theme)
+[2m2026-07-14T21:36:23.698813Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+K          - SetTheme(Some(Dark)) (Change to a dark theme)
+[2m2026-07-14T21:36:23.698821Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+S          - EmitSurfaceSize (Periodically print the surface size)
+[2m2026-07-14T21:36:23.698829Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+S          - Message (Prints a message through a user wake up)
+[2m2026-07-14T21:36:23.698837Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Mouse bindings:
+[2m2026-07-14T21:36:23.698845Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+LMB        - DragResizeWindow (Start window drag-resize)
+[2m2026-07-14T21:36:23.698853Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+LMB        - DragWindow (Start window drag)
+[2m2026-07-14T21:36:23.698860Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+RMB        - ShowWindowMenu (Show window menu)
+[2m2026-07-14T21:36:23.698870Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:23.698890Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Window=187651292130576 changed scale to 1
+[2m2026-07-14T21:36:23.699887Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Window=187651292130576 focused
+[2m2026-07-14T21:36:23.699902Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Modifiers changed to ModifiersState(0x0)
+[2m2026-07-14T21:36:23.716705Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 800, height: 600 }
+[2m2026-07-14T21:36:24.689938Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:25.695112Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:26.700646Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:27.705910Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:28.708154Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:29.711954Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:30.717069Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:31.614430Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187651292130576
+[2m2026-07-14T21:36:31.614703Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-14T21:36:31.614787Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 200, height: 200 }
+[2m2026-07-14T21:36:31.664211Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 230, height: 230 }
+[2m2026-07-14T21:36:31.715868Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 260, height: 260 }
+[2m2026-07-14T21:36:31.717880Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-14T21:36:31.765194Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 290, height: 290 }
+[2m2026-07-14T21:36:31.814397Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 320, height: 320 }
+[2m2026-07-14T21:36:31.866616Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 350, height: 350 }
+[2m2026-07-14T21:36:31.914563Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 380, height: 380 }
+[2m2026-07-14T21:36:31.962722Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 410, height: 410 }
+[2m2026-07-14T21:36:32.006288Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 440, height: 440 }
+[2m2026-07-14T21:36:32.053626Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 470, height: 470 }
+[2m2026-07-14T21:36:32.101012Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 500, height: 500 }
+[2m2026-07-14T21:36:32.148225Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 530, height: 530 }
+[2m2026-07-14T21:36:32.195279Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 560, height: 560 }
+[2m2026-07-14T21:36:32.242326Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 590, height: 590 }
+[2m2026-07-14T21:36:32.293144Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 620, height: 620 }
+[2m2026-07-14T21:36:32.342518Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 650, height: 650 }
+[2m2026-07-14T21:36:32.393042Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 680, height: 680 }
+[2m2026-07-14T21:36:32.442498Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 710, height: 710 }
+[2m2026-07-14T21:36:32.493184Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 740, height: 740 }
+[2m2026-07-14T21:36:32.545451Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 770, height: 770 }
+
+thread 'main' (11457) panicked at winit/examples/application.rs:938:25:
+index out of bounds: the len is 592900 but the index is 592900
+stack backtrace:
+   0:     0xaaaae8ba7600 - std[fd15af9412a96029]::backtrace_rs::backtrace::libunwind::trace
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/../../backtrace/src/backtrace/libunwind.rs:117:9
+   1:     0xaaaae8ba7600 - std[fd15af9412a96029]::backtrace_rs::backtrace::trace_unsynchronized::<std[fd15af9412a96029]::sys::backtrace::_print_fmt::{closure#1}>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/../../backtrace/src/backtrace/mod.rs:66:14
+   2:     0xaaaae8ba7600 - std[fd15af9412a96029]::sys::backtrace::_print_fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:74:9
+   3:     0xaaaae8ba7600 - <<std[fd15af9412a96029]::sys::backtrace::BacktraceLock>::print::DisplayBacktrace as core[908f964b99904f4c]::fmt::Display>::fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:44:26
+   4:     0xaaaae8bbc6d8 - <core[908f964b99904f4c]::fmt::rt::Argument>::fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/fmt/rt.rs:152:76
+   5:     0xaaaae8bbc6d8 - core[908f964b99904f4c]::fmt::write
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/fmt/mod.rs:1687:22
+   6:     0xaaaae8babb80 - std[fd15af9412a96029]::io::default_write_fmt::<std[fd15af9412a96029]::sys::stdio::unix::Stderr>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/io/mod.rs:622:11
+   7:     0xaaaae8babb80 - <std[fd15af9412a96029]::sys::stdio::unix::Stderr as std[fd15af9412a96029]::io::Write>::write_fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/io/mod.rs:1977:13
+   8:     0xaaaae8b94550 - <std[fd15af9412a96029]::sys::backtrace::BacktraceLock>::print
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:47:9
+   9:     0xaaaae8b94550 - std[fd15af9412a96029]::panicking::default_hook::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:292:27
+  10:     0xaaaae8ba2b94 - std[fd15af9412a96029]::panicking::default_hook
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:319:9
+  11:     0xaaaae8ba2d4c - std[fd15af9412a96029]::panicking::panic_with_hook
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:825:13
+  12:     0xaaaae8b945f4 - std[fd15af9412a96029]::panicking::panic_handler::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:698:13
+  13:     0xaaaae8b8d9e4 - std[fd15af9412a96029]::sys::backtrace::__rust_end_short_backtrace::<std[fd15af9412a96029]::panicking::panic_handler::{closure#0}, !>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:182:18
+  14:     0xaaaae8b94ddc - __rustc[6c289b9f9c454d21]::rust_begin_unwind
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:689:5
+  15:     0xaaaae87c716c - core[908f964b99904f4c]::panicking::panic_fmt
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panicking.rs:80:14
+  16:     0xaaaae87c6f70 - core[908f964b99904f4c]::panicking::panic_bounds_check
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/panicking.rs:271:5
+  17:     0xaaaae87f761c - <application[f42d85516edb202f]::WindowState>::draw
+                               at /work/winit-gtk4/winit/examples/application.rs:938:25
+  18:     0xaaaae87f8e6c - <application[f42d85516edb202f]::Application as winit_core[56dbd031b15647e0]::application::ApplicationHandler>::window_event
+                               at /work/winit-gtk4/winit/examples/application.rs:435:42
+  19:     0xaaaae8819d84 - <&mut application[f42d85516edb202f]::Application as winit_core[56dbd031b15647e0]::application::ApplicationHandler>::window_event
+                               at /work/winit-gtk4/winit-core/src/application/mod.rs:377:18
+  20:     0xaaaae8819f08 - <&mut &mut application[f42d85516edb202f]::Application as winit_core[56dbd031b15647e0]::application::ApplicationHandler>::window_event
+                               at /work/winit-gtk4/winit-core/src/application/mod.rs:377:18
+  21:     0xaaaae87e0e8c - <winit_gtk4[2669afbb600eaa0]::event_loop::EventLoop>::single_iteration::<&mut &mut application[f42d85516edb202f]::Application>
+                               at /work/winit-gtk4/winit-gtk4/src/event_loop.rs:406:25
+  22:     0xaaaae87e1a40 - <winit_gtk4[2669afbb600eaa0]::event_loop::EventLoop>::poll_events_with_timeout::<&mut &mut application[f42d85516edb202f]::Application>
+                               at /work/winit-gtk4/winit-gtk4/src/event_loop.rs:356:14
+  23:     0xaaaae87e0874 - <winit_gtk4[2669afbb600eaa0]::event_loop::EventLoop>::pump_app_events::<&mut &mut application[f42d85516edb202f]::Application>
+                               at /work/winit-gtk4/winit-gtk4/src/event_loop.rs:265:18
+  24:     0xaaaae87e1488 - <winit_gtk4[2669afbb600eaa0]::event_loop::EventLoop>::run_app_on_demand::<&mut application[f42d85516edb202f]::Application>
+                               at /work/winit-gtk4/winit-gtk4/src/event_loop.rs:220:24
+  25:     0xaaaae87db67c - <winit[b12b65c28644c812]::platform_impl::linux::EventLoop>::run_app_on_demand::<&mut application[f42d85516edb202f]::Application>
+                               at /work/winit-gtk4/winit/src/platform_impl/linux/mod.rs:206:60
+  26:     0xaaaae87d7bc0 - <winit[b12b65c28644c812]::event_loop::EventLoop>::run_app::<application[f42d85516edb202f]::Application>
+                               at /work/winit-gtk4/winit/src/event_loop.rs:231:42
+  27:     0xaaaae87e8934 - application[f42d85516edb202f]::main
+                               at /work/winit-gtk4/winit/examples/application.rs:77:19
+  28:     0xaaaae880ffb8 - <fn() -> core[908f964b99904f4c]::result::Result<(), alloc[dda9289c345dea20]::boxed::Box<dyn core[908f964b99904f4c]::error::Error>> as core[908f964b99904f4c]::ops::function::FnOnce<()>>::call_once
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/ops/function.rs:250:5
+  29:     0xaaaae87d1238 - std[fd15af9412a96029]::sys::backtrace::__rust_begin_short_backtrace::<fn() -> core[908f964b99904f4c]::result::Result<(), alloc[dda9289c345dea20]::boxed::Box<dyn core[908f964b99904f4c]::error::Error>>, core[908f964b99904f4c]::result::Result<(), alloc[dda9289c345dea20]::boxed::Box<dyn core[908f964b99904f4c]::error::Error>>>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/sys/backtrace.rs:166:18
+  30:     0xaaaae87d0000 - std[fd15af9412a96029]::rt::lang_start::<core[908f964b99904f4c]::result::Result<(), alloc[dda9289c345dea20]::boxed::Box<dyn core[908f964b99904f4c]::error::Error>>>::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/rt.rs:206:18
+  31:     0xaaaae8ba20c4 - <&dyn core[908f964b99904f4c]::ops::function::Fn<(), Output = i32> + core[908f964b99904f4c]::marker::Sync + core[908f964b99904f4c]::panic::unwind_safe::RefUnwindSafe as core[908f964b99904f4c]::ops::function::FnOnce<()>>::call_once
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/core/src/ops/function.rs:287:21
+  32:     0xaaaae8ba20c4 - std[fd15af9412a96029]::panicking::catch_unwind::do_call::<&dyn core[908f964b99904f4c]::ops::function::Fn<(), Output = i32> + core[908f964b99904f4c]::marker::Sync + core[908f964b99904f4c]::panic::unwind_safe::RefUnwindSafe, i32>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:581:40
+  33:     0xaaaae8ba20c4 - std[fd15af9412a96029]::panicking::catch_unwind::<i32, &dyn core[908f964b99904f4c]::ops::function::Fn<(), Output = i32> + core[908f964b99904f4c]::marker::Sync + core[908f964b99904f4c]::panic::unwind_safe::RefUnwindSafe>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:544:19
+  34:     0xaaaae8ba20c4 - std[fd15af9412a96029]::panic::catch_unwind::<&dyn core[908f964b99904f4c]::ops::function::Fn<(), Output = i32> + core[908f964b99904f4c]::marker::Sync + core[908f964b99904f4c]::panic::unwind_safe::RefUnwindSafe, i32>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panic.rs:359:14
+  35:     0xaaaae8ba20c4 - std[fd15af9412a96029]::rt::lang_start_internal::{closure#0}
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/rt.rs:175:24
+  36:     0xaaaae8ba20c4 - std[fd15af9412a96029]::panicking::catch_unwind::do_call::<std[fd15af9412a96029]::rt::lang_start_internal::{closure#0}, isize>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:581:40
+  37:     0xaaaae8ba20c4 - std[fd15af9412a96029]::panicking::catch_unwind::<isize, std[fd15af9412a96029]::rt::lang_start_internal::{closure#0}>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panicking.rs:544:19
+  38:     0xaaaae8ba20c4 - std[fd15af9412a96029]::panic::catch_unwind::<std[fd15af9412a96029]::rt::lang_start_internal::{closure#0}, isize>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/panic.rs:359:14
+  39:     0xaaaae8ba20c4 - std[fd15af9412a96029]::rt::lang_start_internal
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/rt.rs:171:5
+  40:     0xaaaae87cffd8 - std[fd15af9412a96029]::rt::lang_start::<core[908f964b99904f4c]::result::Result<(), alloc[dda9289c345dea20]::boxed::Box<dyn core[908f964b99904f4c]::error::Error>>>
+                               at /rustc/2d8144b7880597b6e6d3dfd63a9a9efae3f533d3/library/std/src/rt.rs:205:5
+  41:     0xaaaae8801784 - main
+  42:     0xffffb5ab225c - <unknown>
+  43:     0xffffb5ab233c - __libc_start_main
+  44:     0xaaaae87c7430 - _start
+  45:                0x0 - <unknown>
+[2m2026-07-14T21:36:32.658229Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Application exited

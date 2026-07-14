@@ -1,0 +1,4 @@
+
+(process:7517): Gdk-CRITICAL **: 21:10:58.430: gdk_surface_get_frame_clock: assertion 'GDK_IS_SURFACE (surface)' failed
+
+(process:7517): Gtk-CRITICAL **: 21:10:58.430: gtk_native_realize: assertion 'clock != NULL' failed

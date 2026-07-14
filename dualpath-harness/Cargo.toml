@@ -1,0 +1,11 @@
+[package]
+name = "dualpath-harness"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+winit = { git = "https://github.com/tauri-apps/winit-gtk4", rev = "74777f7a577f0aa99885d8446a1ab43c30bf6fff", default-features = false, features = ["gtk4"] }
+wry = { git = "https://github.com/Ranrar/wry", rev = "ee1dc548186640ca37fe41751aebd59cd0a55371", features = ["wayland"] }
+raw-window-handle = "0.6"
+
+[workspace]

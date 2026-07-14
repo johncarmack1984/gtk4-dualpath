@@ -1,0 +1,7 @@
+HARNESS: starting; DISPLAY=None WAYLAND_DISPLAY=Some("wayland-1") PUMP=false
+
+(process:8483): Gtk-WARNING **: 21:15:46.557: Unable to acquire session bus: Cannot autolaunch D-Bus without X11 $DISPLAY
+HARNESS: window created; raw handle = Wayland(WaylandWindowHandle { surface: 0xaaaaf5afbc80 })
+HARNESS: webview built and attached
+HARNESS: resized to LogicalSize { width: 1000, height: 700 }
+HARNESS: resized to LogicalSize { width: 1276, height: 773 }
