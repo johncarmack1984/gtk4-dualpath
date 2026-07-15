@@ -1,0 +1,375 @@
+PROBE starting: no softbuffer linked, nothing is drawn
+PROBE INCOHERENT at redraw #1: delivered=None live=800x600 (total 1)
+PROBE delivered SurfaceResized 800x600
+PROBE heartbeat: redraw #200 coherent at 800x600 (incoherent so far: 1)
+PROBE heartbeat: redraw #400 coherent at 800x600 (incoherent so far: 1)
+PROBE INCOHERENT at redraw #479: delivered=Some(PhysicalSize { width: 800, height: 600 }) live=500x500 (total 2)
+PROBE delivered SurfaceResized 500x500
+PROBE INCOHERENT at redraw #482: delivered=Some(PhysicalSize { width: 500, height: 500 }) live=517x517 (total 3)
+PROBE delivered SurfaceResized 517x517
+PROBE INCOHERENT at redraw #486: delivered=Some(PhysicalSize { width: 517, height: 517 }) live=534x534 (total 4)
+PROBE delivered SurfaceResized 534x534
+PROBE INCOHERENT at redraw #489: delivered=Some(PhysicalSize { width: 534, height: 534 }) live=551x551 (total 5)
+PROBE delivered SurfaceResized 551x551
+PROBE INCOHERENT at redraw #493: delivered=Some(PhysicalSize { width: 551, height: 551 }) live=568x568 (total 6)
+PROBE delivered SurfaceResized 568x568
+PROBE INCOHERENT at redraw #497: delivered=Some(PhysicalSize { width: 568, height: 568 }) live=585x585 (total 7)
+PROBE delivered SurfaceResized 585x585
+PROBE INCOHERENT at redraw #500: delivered=Some(PhysicalSize { width: 585, height: 585 }) live=602x602 (total 8)
+PROBE delivered SurfaceResized 602x602
+PROBE INCOHERENT at redraw #503: delivered=Some(PhysicalSize { width: 602, height: 602 }) live=619x619 (total 9)
+PROBE delivered SurfaceResized 619x619
+PROBE INCOHERENT at redraw #507: delivered=Some(PhysicalSize { width: 619, height: 619 }) live=636x636 (total 10)
+PROBE delivered SurfaceResized 636x636
+PROBE INCOHERENT at redraw #510: delivered=Some(PhysicalSize { width: 636, height: 636 }) live=653x653 (total 11)
+PROBE delivered SurfaceResized 653x653
+PROBE INCOHERENT at redraw #514: delivered=Some(PhysicalSize { width: 653, height: 653 }) live=670x670 (total 12)
+PROBE delivered SurfaceResized 670x670
+PROBE INCOHERENT at redraw #517: delivered=Some(PhysicalSize { width: 670, height: 670 }) live=687x687 (total 13)
+PROBE delivered SurfaceResized 687x687
+PROBE INCOHERENT at redraw #521: delivered=Some(PhysicalSize { width: 687, height: 687 }) live=704x704 (total 14)
+PROBE delivered SurfaceResized 704x704
+PROBE INCOHERENT at redraw #524: delivered=Some(PhysicalSize { width: 704, height: 704 }) live=721x721 (total 15)
+PROBE delivered SurfaceResized 721x721
+PROBE INCOHERENT at redraw #528: delivered=Some(PhysicalSize { width: 721, height: 721 }) live=738x738 (total 16)
+PROBE delivered SurfaceResized 738x738
+PROBE INCOHERENT at redraw #531: delivered=Some(PhysicalSize { width: 738, height: 738 }) live=755x755 (total 17)
+PROBE delivered SurfaceResized 755x755
+PROBE INCOHERENT at redraw #535: delivered=Some(PhysicalSize { width: 755, height: 755 }) live=772x772 (total 18)
+PROBE delivered SurfaceResized 772x772
+PROBE INCOHERENT at redraw #538: delivered=Some(PhysicalSize { width: 772, height: 772 }) live=789x789 (total 19)
+PROBE delivered SurfaceResized 789x789
+PROBE INCOHERENT at redraw #542: delivered=Some(PhysicalSize { width: 789, height: 789 }) live=806x800 (total 20)
+PROBE delivered SurfaceResized 806x806
+PROBE delivered SurfaceResized 806x800
+PROBE INCOHERENT at redraw #546: delivered=Some(PhysicalSize { width: 806, height: 800 }) live=823x800 (total 21)
+PROBE delivered SurfaceResized 823x823
+PROBE delivered SurfaceResized 823x800
+PROBE INCOHERENT at redraw #549: delivered=Some(PhysicalSize { width: 823, height: 800 }) live=840x800 (total 22)
+PROBE delivered SurfaceResized 840x840
+PROBE delivered SurfaceResized 840x800
+PROBE INCOHERENT at redraw #553: delivered=Some(PhysicalSize { width: 840, height: 800 }) live=857x800 (total 23)
+PROBE delivered SurfaceResized 857x857
+PROBE delivered SurfaceResized 857x800
+PROBE INCOHERENT at redraw #556: delivered=Some(PhysicalSize { width: 857, height: 800 }) live=874x800 (total 24)
+PROBE delivered SurfaceResized 874x874
+PROBE delivered SurfaceResized 874x800
+PROBE INCOHERENT at redraw #560: delivered=Some(PhysicalSize { width: 874, height: 800 }) live=891x800 (total 25)
+PROBE delivered SurfaceResized 891x891
+PROBE delivered SurfaceResized 891x800
+PROBE INCOHERENT at redraw #564: delivered=Some(PhysicalSize { width: 891, height: 800 }) live=908x800 (total 26)
+PROBE delivered SurfaceResized 908x908
+PROBE delivered SurfaceResized 908x800
+PROBE INCOHERENT at redraw #568: delivered=Some(PhysicalSize { width: 908, height: 800 }) live=920x800 (total 27)
+PROBE delivered SurfaceResized 920x920
+PROBE delivered SurfaceResized 920x800
+PROBE INCOHERENT at redraw #571: delivered=Some(PhysicalSize { width: 920, height: 800 }) live=903x800 (total 28)
+PROBE delivered SurfaceResized 903x903
+PROBE delivered SurfaceResized 903x800
+PROBE INCOHERENT at redraw #575: delivered=Some(PhysicalSize { width: 903, height: 800 }) live=886x800 (total 29)
+PROBE delivered SurfaceResized 886x886
+PROBE delivered SurfaceResized 886x800
+PROBE INCOHERENT at redraw #579: delivered=Some(PhysicalSize { width: 886, height: 800 }) live=869x800 (total 30)
+PROBE delivered SurfaceResized 869x869
+PROBE delivered SurfaceResized 869x800
+PROBE INCOHERENT at redraw #582: delivered=Some(PhysicalSize { width: 869, height: 800 }) live=852x800 (total 31)
+PROBE delivered SurfaceResized 852x852
+PROBE delivered SurfaceResized 852x800
+PROBE INCOHERENT at redraw #586: delivered=Some(PhysicalSize { width: 852, height: 800 }) live=835x800 (total 32)
+PROBE delivered SurfaceResized 835x835
+PROBE delivered SurfaceResized 835x800
+PROBE INCOHERENT at redraw #590: delivered=Some(PhysicalSize { width: 835, height: 800 }) live=818x800 (total 33)
+PROBE delivered SurfaceResized 818x818
+PROBE delivered SurfaceResized 818x800
+PROBE INCOHERENT at redraw #594: delivered=Some(PhysicalSize { width: 818, height: 800 }) live=801x800 (total 34)
+PROBE delivered SurfaceResized 801x801
+PROBE delivered SurfaceResized 801x800
+PROBE INCOHERENT at redraw #598: delivered=Some(PhysicalSize { width: 801, height: 800 }) live=784x784 (total 35)
+PROBE delivered SurfaceResized 784x784
+PROBE heartbeat: redraw #600 coherent at 784x784 (incoherent so far: 35)
+PROBE INCOHERENT at redraw #601: delivered=Some(PhysicalSize { width: 784, height: 784 }) live=767x767 (total 36)
+PROBE delivered SurfaceResized 767x767
+PROBE INCOHERENT at redraw #605: delivered=Some(PhysicalSize { width: 767, height: 767 }) live=750x750 (total 37)
+PROBE delivered SurfaceResized 750x750
+PROBE INCOHERENT at redraw #609: delivered=Some(PhysicalSize { width: 750, height: 750 }) live=733x733 (total 38)
+PROBE delivered SurfaceResized 733x733
+PROBE INCOHERENT at redraw #613: delivered=Some(PhysicalSize { width: 733, height: 733 }) live=716x716 (total 39)
+PROBE delivered SurfaceResized 716x716
+PROBE INCOHERENT at redraw #616: delivered=Some(PhysicalSize { width: 716, height: 716 }) live=699x699 (total 40)
+PROBE delivered SurfaceResized 699x699
+PROBE INCOHERENT at redraw #620: delivered=Some(PhysicalSize { width: 699, height: 699 }) live=682x682 (total 41)
+PROBE delivered SurfaceResized 682x682
+PROBE INCOHERENT at redraw #624: delivered=Some(PhysicalSize { width: 682, height: 682 }) live=665x665 (total 42)
+PROBE delivered SurfaceResized 665x665
+PROBE INCOHERENT at redraw #627: delivered=Some(PhysicalSize { width: 665, height: 665 }) live=648x648 (total 43)
+PROBE delivered SurfaceResized 648x648
+PROBE INCOHERENT at redraw #631: delivered=Some(PhysicalSize { width: 648, height: 648 }) live=631x631 (total 44)
+PROBE delivered SurfaceResized 631x631
+PROBE INCOHERENT at redraw #635: delivered=Some(PhysicalSize { width: 631, height: 631 }) live=614x614 (total 45)
+PROBE delivered SurfaceResized 614x614
+PROBE INCOHERENT at redraw #638: delivered=Some(PhysicalSize { width: 614, height: 614 }) live=597x597 (total 46)
+PROBE delivered SurfaceResized 597x597
+PROBE INCOHERENT at redraw #642: delivered=Some(PhysicalSize { width: 597, height: 597 }) live=580x580 (total 47)
+PROBE delivered SurfaceResized 580x580
+PROBE INCOHERENT at redraw #646: delivered=Some(PhysicalSize { width: 580, height: 580 }) live=563x563 (total 48)
+PROBE delivered SurfaceResized 563x563
+PROBE INCOHERENT at redraw #649: delivered=Some(PhysicalSize { width: 563, height: 563 }) live=546x546 (total 49)
+PROBE delivered SurfaceResized 546x546
+PROBE INCOHERENT at redraw #653: delivered=Some(PhysicalSize { width: 546, height: 546 }) live=529x529 (total 50)
+PROBE delivered SurfaceResized 529x529
+PROBE INCOHERENT at redraw #657: delivered=Some(PhysicalSize { width: 529, height: 529 }) live=512x512 (total 51)
+PROBE delivered SurfaceResized 512x512
+PROBE INCOHERENT at redraw #660: delivered=Some(PhysicalSize { width: 512, height: 512 }) live=700x700 (total 52)
+PROBE delivered SurfaceResized 708x708
+PROBE delivered SurfaceResized 700x700
+PROBE INCOHERENT at redraw #662: delivered=Some(PhysicalSize { width: 700, height: 700 }) live=708x708 (total 53)
+PROBE delivered SurfaceResized 708x708
+PROBE INCOHERENT at redraw #663: delivered=Some(PhysicalSize { width: 708, height: 708 }) live=700x700 (total 54)
+PROBE delivered SurfaceResized 700x700
+PROBE INCOHERENT at redraw #664: delivered=Some(PhysicalSize { width: 700, height: 700 }) live=708x708 (total 55)
+PROBE delivered SurfaceResized 708x708
+PROBE INCOHERENT at redraw #665: delivered=Some(PhysicalSize { width: 708, height: 708 }) live=700x700 (total 56)
+PROBE delivered SurfaceResized 700x700
+PROBE INCOHERENT at redraw #667: delivered=Some(PhysicalSize { width: 700, height: 700 }) live=500x500 (total 57)
+PROBE delivered SurfaceResized 500x500
+PROBE INCOHERENT at redraw #670: delivered=Some(PhysicalSize { width: 500, height: 500 }) live=517x517 (total 58)
+PROBE delivered SurfaceResized 517x517
+PROBE INCOHERENT at redraw #673: delivered=Some(PhysicalSize { width: 517, height: 517 }) live=534x534 (total 59)
+PROBE delivered SurfaceResized 534x534
+PROBE INCOHERENT at redraw #677: delivered=Some(PhysicalSize { width: 534, height: 534 }) live=551x551 (total 60)
+PROBE delivered SurfaceResized 551x551
+PROBE INCOHERENT at redraw #680: delivered=Some(PhysicalSize { width: 551, height: 551 }) live=568x568 (total 61)
+PROBE delivered SurfaceResized 568x568
+PROBE INCOHERENT at redraw #683: delivered=Some(PhysicalSize { width: 568, height: 568 }) live=585x585 (total 62)
+PROBE delivered SurfaceResized 585x585
+PROBE INCOHERENT at redraw #687: delivered=Some(PhysicalSize { width: 585, height: 585 }) live=602x602 (total 63)
+PROBE delivered SurfaceResized 602x602
+PROBE INCOHERENT at redraw #691: delivered=Some(PhysicalSize { width: 602, height: 602 }) live=619x619 (total 64)
+PROBE delivered SurfaceResized 619x619
+PROBE INCOHERENT at redraw #695: delivered=Some(PhysicalSize { width: 619, height: 619 }) live=636x636 (total 65)
+PROBE delivered SurfaceResized 636x636
+PROBE INCOHERENT at redraw #698: delivered=Some(PhysicalSize { width: 636, height: 636 }) live=653x653 (total 66)
+PROBE delivered SurfaceResized 653x653
+PROBE INCOHERENT at redraw #702: delivered=Some(PhysicalSize { width: 653, height: 653 }) live=670x670 (total 67)
+PROBE delivered SurfaceResized 670x670
+PROBE INCOHERENT at redraw #706: delivered=Some(PhysicalSize { width: 670, height: 670 }) live=687x687 (total 68)
+PROBE delivered SurfaceResized 687x687
+PROBE INCOHERENT at redraw #709: delivered=Some(PhysicalSize { width: 687, height: 687 }) live=704x704 (total 69)
+PROBE delivered SurfaceResized 704x704
+PROBE INCOHERENT at redraw #713: delivered=Some(PhysicalSize { width: 704, height: 704 }) live=721x721 (total 70)
+PROBE delivered SurfaceResized 721x721
+PROBE INCOHERENT at redraw #716: delivered=Some(PhysicalSize { width: 721, height: 721 }) live=738x738 (total 71)
+PROBE delivered SurfaceResized 738x738
+PROBE INCOHERENT at redraw #720: delivered=Some(PhysicalSize { width: 738, height: 738 }) live=755x755 (total 72)
+PROBE delivered SurfaceResized 755x755
+PROBE INCOHERENT at redraw #724: delivered=Some(PhysicalSize { width: 755, height: 755 }) live=772x772 (total 73)
+PROBE delivered SurfaceResized 772x772
+PROBE INCOHERENT at redraw #727: delivered=Some(PhysicalSize { width: 772, height: 772 }) live=789x789 (total 74)
+PROBE delivered SurfaceResized 789x789
+PROBE INCOHERENT at redraw #731: delivered=Some(PhysicalSize { width: 789, height: 789 }) live=806x800 (total 75)
+PROBE delivered SurfaceResized 806x806
+PROBE delivered SurfaceResized 806x800
+PROBE INCOHERENT at redraw #734: delivered=Some(PhysicalSize { width: 806, height: 800 }) live=823x800 (total 76)
+PROBE delivered SurfaceResized 823x823
+PROBE delivered SurfaceResized 823x800
+PROBE INCOHERENT at redraw #738: delivered=Some(PhysicalSize { width: 823, height: 800 }) live=840x800 (total 77)
+PROBE delivered SurfaceResized 840x840
+PROBE delivered SurfaceResized 840x800
+PROBE INCOHERENT at redraw #742: delivered=Some(PhysicalSize { width: 840, height: 800 }) live=857x800 (total 78)
+PROBE delivered SurfaceResized 857x857
+PROBE delivered SurfaceResized 857x800
+PROBE INCOHERENT at redraw #745: delivered=Some(PhysicalSize { width: 857, height: 800 }) live=874x800 (total 79)
+PROBE delivered SurfaceResized 874x874
+PROBE delivered SurfaceResized 874x800
+PROBE INCOHERENT at redraw #749: delivered=Some(PhysicalSize { width: 874, height: 800 }) live=891x800 (total 80)
+PROBE delivered SurfaceResized 891x891
+PROBE delivered SurfaceResized 891x800
+PROBE INCOHERENT at redraw #752: delivered=Some(PhysicalSize { width: 891, height: 800 }) live=908x800 (total 81)
+PROBE delivered SurfaceResized 908x908
+PROBE delivered SurfaceResized 908x800
+PROBE INCOHERENT at redraw #756: delivered=Some(PhysicalSize { width: 908, height: 800 }) live=920x800 (total 82)
+PROBE delivered SurfaceResized 920x920
+PROBE delivered SurfaceResized 920x800
+PROBE INCOHERENT at redraw #760: delivered=Some(PhysicalSize { width: 920, height: 800 }) live=903x800 (total 83)
+PROBE delivered SurfaceResized 903x903
+PROBE delivered SurfaceResized 903x800
+PROBE INCOHERENT at redraw #763: delivered=Some(PhysicalSize { width: 903, height: 800 }) live=886x800 (total 84)
+PROBE delivered SurfaceResized 886x886
+PROBE delivered SurfaceResized 886x800
+PROBE INCOHERENT at redraw #767: delivered=Some(PhysicalSize { width: 886, height: 800 }) live=869x800 (total 85)
+PROBE delivered SurfaceResized 869x869
+PROBE delivered SurfaceResized 869x800
+PROBE INCOHERENT at redraw #771: delivered=Some(PhysicalSize { width: 869, height: 800 }) live=852x800 (total 86)
+PROBE delivered SurfaceResized 852x852
+PROBE delivered SurfaceResized 852x800
+PROBE INCOHERENT at redraw #775: delivered=Some(PhysicalSize { width: 852, height: 800 }) live=835x800 (total 87)
+PROBE delivered SurfaceResized 835x835
+PROBE delivered SurfaceResized 835x800
+PROBE INCOHERENT at redraw #778: delivered=Some(PhysicalSize { width: 835, height: 800 }) live=818x800 (total 88)
+PROBE delivered SurfaceResized 818x818
+PROBE delivered SurfaceResized 818x800
+PROBE INCOHERENT at redraw #782: delivered=Some(PhysicalSize { width: 818, height: 800 }) live=801x800 (total 89)
+PROBE delivered SurfaceResized 801x801
+PROBE delivered SurfaceResized 801x800
+PROBE INCOHERENT at redraw #785: delivered=Some(PhysicalSize { width: 801, height: 800 }) live=784x784 (total 90)
+PROBE delivered SurfaceResized 784x784
+PROBE INCOHERENT at redraw #789: delivered=Some(PhysicalSize { width: 784, height: 784 }) live=767x767 (total 91)
+PROBE delivered SurfaceResized 767x767
+PROBE INCOHERENT at redraw #792: delivered=Some(PhysicalSize { width: 767, height: 767 }) live=750x750 (total 92)
+PROBE delivered SurfaceResized 750x750
+PROBE INCOHERENT at redraw #796: delivered=Some(PhysicalSize { width: 750, height: 750 }) live=733x733 (total 93)
+PROBE delivered SurfaceResized 733x733
+PROBE INCOHERENT at redraw #800: delivered=Some(PhysicalSize { width: 733, height: 733 }) live=716x716 (total 94)
+PROBE delivered SurfaceResized 716x716
+PROBE INCOHERENT at redraw #804: delivered=Some(PhysicalSize { width: 716, height: 716 }) live=699x699 (total 95)
+PROBE delivered SurfaceResized 699x699
+PROBE INCOHERENT at redraw #808: delivered=Some(PhysicalSize { width: 699, height: 699 }) live=682x682 (total 96)
+PROBE delivered SurfaceResized 682x682
+PROBE INCOHERENT at redraw #811: delivered=Some(PhysicalSize { width: 682, height: 682 }) live=665x665 (total 97)
+PROBE delivered SurfaceResized 665x665
+PROBE INCOHERENT at redraw #815: delivered=Some(PhysicalSize { width: 665, height: 665 }) live=648x648 (total 98)
+PROBE delivered SurfaceResized 648x648
+PROBE INCOHERENT at redraw #819: delivered=Some(PhysicalSize { width: 648, height: 648 }) live=631x631 (total 99)
+PROBE delivered SurfaceResized 631x631
+PROBE INCOHERENT at redraw #822: delivered=Some(PhysicalSize { width: 631, height: 631 }) live=614x614 (total 100)
+PROBE delivered SurfaceResized 614x614
+PROBE INCOHERENT at redraw #825: delivered=Some(PhysicalSize { width: 614, height: 614 }) live=597x597 (total 101)
+PROBE delivered SurfaceResized 597x597
+PROBE INCOHERENT at redraw #829: delivered=Some(PhysicalSize { width: 597, height: 597 }) live=580x580 (total 102)
+PROBE delivered SurfaceResized 580x580
+PROBE INCOHERENT at redraw #832: delivered=Some(PhysicalSize { width: 580, height: 580 }) live=563x563 (total 103)
+PROBE delivered SurfaceResized 563x563
+PROBE INCOHERENT at redraw #835: delivered=Some(PhysicalSize { width: 563, height: 563 }) live=546x546 (total 104)
+PROBE delivered SurfaceResized 546x546
+PROBE INCOHERENT at redraw #839: delivered=Some(PhysicalSize { width: 546, height: 546 }) live=529x529 (total 105)
+PROBE delivered SurfaceResized 529x529
+PROBE INCOHERENT at redraw #842: delivered=Some(PhysicalSize { width: 529, height: 529 }) live=512x512 (total 106)
+PROBE delivered SurfaceResized 512x512
+PROBE INCOHERENT at redraw #846: delivered=Some(PhysicalSize { width: 512, height: 512 }) live=708x708 (total 107)
+PROBE delivered SurfaceResized 708x708
+PROBE INCOHERENT at redraw #849: delivered=Some(PhysicalSize { width: 708, height: 708 }) live=500x500 (total 108)
+PROBE delivered SurfaceResized 500x500
+PROBE INCOHERENT at redraw #852: delivered=Some(PhysicalSize { width: 500, height: 500 }) live=517x517 (total 109)
+PROBE delivered SurfaceResized 517x517
+PROBE INCOHERENT at redraw #855: delivered=Some(PhysicalSize { width: 517, height: 517 }) live=534x534 (total 110)
+PROBE delivered SurfaceResized 534x534
+PROBE INCOHERENT at redraw #859: delivered=Some(PhysicalSize { width: 534, height: 534 }) live=551x551 (total 111)
+PROBE delivered SurfaceResized 551x551
+PROBE INCOHERENT at redraw #862: delivered=Some(PhysicalSize { width: 551, height: 551 }) live=568x568 (total 112)
+PROBE delivered SurfaceResized 568x568
+PROBE INCOHERENT at redraw #866: delivered=Some(PhysicalSize { width: 568, height: 568 }) live=585x585 (total 113)
+PROBE delivered SurfaceResized 585x585
+PROBE INCOHERENT at redraw #869: delivered=Some(PhysicalSize { width: 585, height: 585 }) live=602x602 (total 114)
+PROBE delivered SurfaceResized 602x602
+PROBE INCOHERENT at redraw #873: delivered=Some(PhysicalSize { width: 602, height: 602 }) live=619x619 (total 115)
+PROBE delivered SurfaceResized 619x619
+PROBE INCOHERENT at redraw #877: delivered=Some(PhysicalSize { width: 619, height: 619 }) live=636x636 (total 116)
+PROBE delivered SurfaceResized 636x636
+PROBE INCOHERENT at redraw #880: delivered=Some(PhysicalSize { width: 636, height: 636 }) live=653x653 (total 117)
+PROBE delivered SurfaceResized 653x653
+PROBE INCOHERENT at redraw #884: delivered=Some(PhysicalSize { width: 653, height: 653 }) live=670x670 (total 118)
+PROBE delivered SurfaceResized 670x670
+PROBE INCOHERENT at redraw #888: delivered=Some(PhysicalSize { width: 670, height: 670 }) live=687x687 (total 119)
+PROBE delivered SurfaceResized 687x687
+PROBE INCOHERENT at redraw #891: delivered=Some(PhysicalSize { width: 687, height: 687 }) live=704x704 (total 120)
+PROBE delivered SurfaceResized 704x704
+PROBE INCOHERENT at redraw #895: delivered=Some(PhysicalSize { width: 704, height: 704 }) live=721x721 (total 121)
+PROBE delivered SurfaceResized 721x721
+PROBE INCOHERENT at redraw #898: delivered=Some(PhysicalSize { width: 721, height: 721 }) live=738x738 (total 122)
+PROBE delivered SurfaceResized 738x738
+PROBE INCOHERENT at redraw #902: delivered=Some(PhysicalSize { width: 738, height: 738 }) live=755x755 (total 123)
+PROBE delivered SurfaceResized 755x755
+PROBE INCOHERENT at redraw #905: delivered=Some(PhysicalSize { width: 755, height: 755 }) live=772x772 (total 124)
+PROBE delivered SurfaceResized 772x772
+PROBE INCOHERENT at redraw #909: delivered=Some(PhysicalSize { width: 772, height: 772 }) live=789x789 (total 125)
+PROBE delivered SurfaceResized 789x789
+PROBE INCOHERENT at redraw #913: delivered=Some(PhysicalSize { width: 789, height: 789 }) live=806x800 (total 126)
+PROBE delivered SurfaceResized 806x806
+PROBE delivered SurfaceResized 806x800
+PROBE INCOHERENT at redraw #916: delivered=Some(PhysicalSize { width: 806, height: 800 }) live=823x800 (total 127)
+PROBE delivered SurfaceResized 823x823
+PROBE delivered SurfaceResized 823x800
+PROBE INCOHERENT at redraw #920: delivered=Some(PhysicalSize { width: 823, height: 800 }) live=840x800 (total 128)
+PROBE delivered SurfaceResized 840x840
+PROBE delivered SurfaceResized 840x800
+PROBE INCOHERENT at redraw #924: delivered=Some(PhysicalSize { width: 840, height: 800 }) live=857x800 (total 129)
+PROBE delivered SurfaceResized 857x857
+PROBE delivered SurfaceResized 857x800
+PROBE INCOHERENT at redraw #927: delivered=Some(PhysicalSize { width: 857, height: 800 }) live=874x800 (total 130)
+PROBE delivered SurfaceResized 874x874
+PROBE delivered SurfaceResized 874x800
+PROBE INCOHERENT at redraw #931: delivered=Some(PhysicalSize { width: 874, height: 800 }) live=891x800 (total 131)
+PROBE delivered SurfaceResized 891x891
+PROBE delivered SurfaceResized 891x800
+PROBE INCOHERENT at redraw #934: delivered=Some(PhysicalSize { width: 891, height: 800 }) live=908x800 (total 132)
+PROBE delivered SurfaceResized 908x908
+PROBE delivered SurfaceResized 908x800
+PROBE INCOHERENT at redraw #938: delivered=Some(PhysicalSize { width: 908, height: 800 }) live=920x800 (total 133)
+PROBE delivered SurfaceResized 920x920
+PROBE delivered SurfaceResized 920x800
+PROBE INCOHERENT at redraw #941: delivered=Some(PhysicalSize { width: 920, height: 800 }) live=903x800 (total 134)
+PROBE delivered SurfaceResized 903x903
+PROBE delivered SurfaceResized 903x800
+PROBE INCOHERENT at redraw #945: delivered=Some(PhysicalSize { width: 903, height: 800 }) live=886x800 (total 135)
+PROBE delivered SurfaceResized 886x886
+PROBE delivered SurfaceResized 886x800
+PROBE INCOHERENT at redraw #949: delivered=Some(PhysicalSize { width: 886, height: 800 }) live=869x800 (total 136)
+PROBE delivered SurfaceResized 869x869
+PROBE delivered SurfaceResized 869x800
+PROBE INCOHERENT at redraw #953: delivered=Some(PhysicalSize { width: 869, height: 800 }) live=852x800 (total 137)
+PROBE delivered SurfaceResized 852x852
+PROBE delivered SurfaceResized 852x800
+PROBE INCOHERENT at redraw #956: delivered=Some(PhysicalSize { width: 852, height: 800 }) live=835x800 (total 138)
+PROBE delivered SurfaceResized 835x835
+PROBE delivered SurfaceResized 835x800
+PROBE INCOHERENT at redraw #960: delivered=Some(PhysicalSize { width: 835, height: 800 }) live=818x800 (total 139)
+PROBE delivered SurfaceResized 818x818
+PROBE delivered SurfaceResized 818x800
+PROBE INCOHERENT at redraw #963: delivered=Some(PhysicalSize { width: 818, height: 800 }) live=801x800 (total 140)
+PROBE delivered SurfaceResized 801x801
+PROBE delivered SurfaceResized 801x800
+PROBE INCOHERENT at redraw #967: delivered=Some(PhysicalSize { width: 801, height: 800 }) live=784x784 (total 141)
+PROBE delivered SurfaceResized 784x784
+PROBE INCOHERENT at redraw #970: delivered=Some(PhysicalSize { width: 784, height: 784 }) live=767x767 (total 142)
+PROBE delivered SurfaceResized 767x767
+PROBE INCOHERENT at redraw #974: delivered=Some(PhysicalSize { width: 767, height: 767 }) live=750x750 (total 143)
+PROBE delivered SurfaceResized 750x750
+PROBE INCOHERENT at redraw #977: delivered=Some(PhysicalSize { width: 750, height: 750 }) live=733x733 (total 144)
+PROBE delivered SurfaceResized 733x733
+PROBE INCOHERENT at redraw #981: delivered=Some(PhysicalSize { width: 733, height: 733 }) live=716x716 (total 145)
+PROBE delivered SurfaceResized 716x716
+PROBE INCOHERENT at redraw #984: delivered=Some(PhysicalSize { width: 716, height: 716 }) live=699x699 (total 146)
+PROBE delivered SurfaceResized 699x699
+PROBE INCOHERENT at redraw #988: delivered=Some(PhysicalSize { width: 699, height: 699 }) live=682x682 (total 147)
+PROBE delivered SurfaceResized 682x682
+PROBE INCOHERENT at redraw #992: delivered=Some(PhysicalSize { width: 682, height: 682 }) live=665x665 (total 148)
+PROBE delivered SurfaceResized 665x665
+PROBE INCOHERENT at redraw #995: delivered=Some(PhysicalSize { width: 665, height: 665 }) live=648x648 (total 149)
+PROBE delivered SurfaceResized 648x648
+PROBE INCOHERENT at redraw #999: delivered=Some(PhysicalSize { width: 648, height: 648 }) live=631x631 (total 150)
+PROBE delivered SurfaceResized 631x631
+PROBE heartbeat: redraw #1000 coherent at 631x631 (incoherent so far: 150)
+PROBE INCOHERENT at redraw #1002: delivered=Some(PhysicalSize { width: 631, height: 631 }) live=614x614 (total 151)
+PROBE delivered SurfaceResized 614x614
+PROBE INCOHERENT at redraw #1006: delivered=Some(PhysicalSize { width: 614, height: 614 }) live=597x597 (total 152)
+PROBE delivered SurfaceResized 597x597
+PROBE INCOHERENT at redraw #1010: delivered=Some(PhysicalSize { width: 597, height: 597 }) live=580x580 (total 153)
+PROBE delivered SurfaceResized 580x580
+PROBE INCOHERENT at redraw #1013: delivered=Some(PhysicalSize { width: 580, height: 580 }) live=563x563 (total 154)
+PROBE delivered SurfaceResized 563x563
+PROBE INCOHERENT at redraw #1017: delivered=Some(PhysicalSize { width: 563, height: 563 }) live=546x546 (total 155)
+PROBE delivered SurfaceResized 546x546
+PROBE INCOHERENT at redraw #1020: delivered=Some(PhysicalSize { width: 546, height: 546 }) live=529x529 (total 156)
+PROBE delivered SurfaceResized 529x529
+PROBE INCOHERENT at redraw #1024: delivered=Some(PhysicalSize { width: 529, height: 529 }) live=512x512 (total 157)
+PROBE delivered SurfaceResized 512x512
+PROBE INCOHERENT at redraw #1027: delivered=Some(PhysicalSize { width: 512, height: 512 }) live=708x708 (total 158)
+PROBE delivered SurfaceResized 708x708
+PROBE INCOHERENT at redraw #1028: delivered=Some(PhysicalSize { width: 708, height: 708 }) live=700x700 (total 159)
+PROBE delivered SurfaceResized 700x700
+PROBE INCOHERENT at redraw #1031: delivered=Some(PhysicalSize { width: 700, height: 700 }) live=708x708 (total 160)
+PROBE delivered SurfaceResized 708x708
+PROBE INCOHERENT at redraw #1032: delivered=Some(PhysicalSize { width: 708, height: 708 }) live=700x700 (total 161)
+PROBE delivered SurfaceResized 700x700
+PROBE INCOHERENT at redraw #1034: delivered=Some(PhysicalSize { width: 700, height: 700 }) live=708x708 (total 162)
+PROBE delivered SurfaceResized 708x708

@@ -1,0 +1,101 @@
+diff --git a/winit-gtk4/src/event_loop.rs b/winit-gtk4/src/event_loop.rs
+index 31384ae..72a17b4 100644
+--- a/winit-gtk4/src/event_loop.rs
++++ b/winit-gtk4/src/event_loop.rs
+@@ -63,6 +63,10 @@ pub struct EventLoop {
+     active_event_loop: ActiveEventLoop,
+     buffer_command_sink: CommandSink,
+     buffer_sink: EventSink,
++    /// Last `SurfaceResized` size delivered to the application per window,
++    /// used at dispatch time to keep deliveries coherent with live
++    /// `surface_size()` queries.
++    last_delivered_size: HashMap<WindowId, PhysicalSize<u32>>,
+     loop_running: bool,
+     context: gtk4::glib::MainContext,
+ }
+@@ -192,6 +196,7 @@ impl EventLoop {
+             },
+             buffer_command_sink: CommandSink::new(),
+             buffer_sink: EventSink::new(),
++            last_delivered_size: HashMap::new(),
+             loop_running: false,
+             context,
+         })
+@@ -403,6 +408,46 @@ impl EventLoop {
+         for event in self.buffer_sink.drain() {
+             match event {
+                 Event::Window { window_id, event } => {
++                    // The GDK `layout` callback updates the window's cached size
++                    // immediately, while its `SurfaceResized` waits in this sink,
++                    // so a `RedrawRequested` queued in between would let the
++                    // application draw against a `surface_size()` it has never
++                    // been delivered. Coalesce duplicate resizes and synthesize
++                    // the missing one before any redraw, so that the delivered
++                    // size always matches a live query at draw time.
++                    match &event {
++                        WindowEvent::SurfaceResized(size) => {
++                            if self.last_delivered_size.get(&window_id) == Some(size) {
++                                continue;
++                            }
++                            self.last_delivered_size.insert(window_id, *size);
++                        },
++                        WindowEvent::RedrawRequested => {
++                            let live = {
++                                let shared = self.active_event_loop.shared.borrow();
++                                shared
++                                    .windows
++                                    .get(&window_id)
++                                    .and_then(Weak::upgrade)
++                                    .map(|window| window.current_surface_size())
++                            };
++                            if let Some(live) = live {
++                                if self.last_delivered_size.get(&window_id) != Some(&live) {
++                                    self.last_delivered_size.insert(window_id, live);
++                                    app.window_event(
++                                        &self.active_event_loop,
++                                        window_id,
++                                        WindowEvent::SurfaceResized(live),
++                                    );
++                                }
++                            }
++                        },
++                        WindowEvent::Destroyed => {
++                            self.last_delivered_size.remove(&window_id);
++                        },
++                        _ => {},
++                    }
++
+                     app.window_event(&self.active_event_loop, window_id, event);
+                 },
+                 Event::ScaleFactorChanged { window_id, scale_factor, surface_size } => {
+diff --git a/winit-gtk4/src/window/mod.rs b/winit-gtk4/src/window/mod.rs
+index 17f94b2..0c265c9 100644
+--- a/winit-gtk4/src/window/mod.rs
++++ b/winit-gtk4/src/window/mod.rs
+@@ -297,6 +297,16 @@ impl UnownedWindow {
+         self.window_id
+     }
+ 
++    /// Surface size as the application would observe it through a live
++    /// [`surface_size`](CoreWindow::surface_size) query. The GDK `layout`
++    /// callback updates this state before the matching `SurfaceResized`
++    /// event is drained from the sink, so the event loop consults it at
++    /// dispatch time to keep delivered sizes coherent with live queries.
++    pub(crate) fn current_surface_size(&self) -> PhysicalSize<u32> {
++        let state = self.state.lock().unwrap();
++        state.surface_size.to_physical(state.scale_factor)
++    }
++
+     pub(crate) fn xwindow(&self) -> std::sync::MutexGuard<'_, Option<crate::x11::GtkXWindow>> {
+         self.xwindow.lock().unwrap()
+     }
+@@ -984,8 +994,7 @@ impl CoreWindow for Window {
+     }
+ 
+     fn surface_size(&self) -> PhysicalSize<u32> {
+-        let state = self.state.lock().unwrap();
+-        state.surface_size.to_physical(state.scale_factor)
++        self.current_surface_size()
+     }
+ 
+     fn request_surface_size(&self, size: Size) -> Option<PhysicalSize<u32>> {

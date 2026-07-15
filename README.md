@@ -31,3 +31,13 @@ Two env notes for CI or unprivileged containers: `WEBKIT_DISABLE_SANDBOX_THIS_IS
 ## Panic repro
 
 `panic-repro.log`: winit-gtk4's own `application` example, X11 under Xvfb with no window manager, window grown in 30 px steps. Panics with `index out of bounds: the len is 592900 but the index is 592900`, where 592900 is 770x770, the last size delivered to the app, while the surface had already stepped to 800. Reproducing without a compositor rules out KDE- or Wayland-specific causes.
+
+## Ordering probe and tested fix (2026-07-15)
+
+Follow-up to the panic repro, isolating the bug from the example's softbuffer drawing.
+
+- `dualpath-harness/src/bin/probe.rs` - links no softbuffer and draws nothing. Logs every delivered `SurfaceResized` and compares a live `surface_size()` at each `RedrawRequested`. Against the pinned rev, one ramp pass produced 162 redraws where the live size was ahead of anything the app had been delivered, out of 208 size deliveries; the first redraw arrives before any size event at all (`dualpath-shots/ramp-probe-unpatched.log`). Softbuffer is the messenger, not the cause: noop-ing the example's draw hides the panic but not the stale deliveries.
+- `run-ramp.sh` - drives the grow/shrink ramp plus a rapid-jitter phase with xdotool. The jitter phase triggers the panic reliably: unpatched `application` dies in the first cycle with `len is 490000 but the index is 490000`, the 700 to 708 step (`dualpath-shots/ramp-app-unpatched.log`).
+- `coherence-fix.diff` - dispatch-time fix in the backend event loop (+56/-2, applies to the pinned rev): track the last delivered size per window, coalesce duplicate `SurfaceResized`, synthesize the missing one before `RedrawRequested` when the live size differs. Restores the invariant that a redraw never observes a size the app wasn't told about.
+
+With the diff applied: the stock `application` example survives three full ramp cycles, 205 size events, no panic (`ramp-app-patched.log`); the probe reports zero incoherent redraws over 1000+ redraws and 253 deliveries (`ramp-probe-patched.log`); and the t1c harness legs are unchanged on both display servers (`t1c-fixcheck-app.log`, `t1c-wl-fixcheck-app.log`, `t1c-wl-fixcheck-typed.png`).

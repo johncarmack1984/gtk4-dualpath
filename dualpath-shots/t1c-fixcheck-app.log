@@ -1,0 +1,8 @@
+HARNESS: starting; DISPLAY=Some(":99") WAYLAND_DISPLAY=None PUMP=false
+HARNESS: window created; raw handle = Xlib(XlibWindowHandle { window: 2097156, visual_id: 0 })
+
+(process:4749): Gdk-CRITICAL **: 15:10:17.232: gdk_surface_get_frame_clock: assertion 'GDK_IS_SURFACE (surface)' failed
+
+(process:4749): Gtk-CRITICAL **: 15:10:17.233: gtk_native_realize: assertion 'clock != NULL' failed
+HARNESS: webview built and attached
+HARNESS: resized to LogicalSize { width: 800, height: 600 }
