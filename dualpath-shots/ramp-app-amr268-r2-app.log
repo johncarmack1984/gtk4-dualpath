@@ -1,0 +1,326 @@
+[2m2026-07-16T03:01:41.771500Z[0m [33m WARN[0m [2mwinit_x11::xdisplay[0m[2m:[0m error setting XSETTINGS; Xft options won't reload automatically
+[2m2026-07-16T03:01:41.771900Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Starting to send user event every second
+[2m2026-07-16T03:01:41.772210Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Loading cursor assets
+[2m2026-07-16T03:01:41.772463Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ready to create surfaces
+[2m2026-07-16T03:01:41.772480Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Monitors information
+[2m2026-07-16T03:01:41.772508Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Primary monitor: screen (screen)
+[2m2026-07-16T03:01:41.772520Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   1280x800
+[2m2026-07-16T03:01:41.772534Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   Position: 0,0
+[2m2026-07-16T03:01:41.772545Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   Scale factor: 1
+[2m2026-07-16T03:01:41.772556Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m   Available modes (width x height x bit-depth):
+[2m2026-07-16T03:01:41.772566Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m     1280x800
+[2m2026-07-16T03:01:41.783666Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Theme: Light
+[2m2026-07-16T03:01:41.783703Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 800, height: 600 }
+[2m2026-07-16T03:01:41.783743Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Created new window with id=187650981439552
+[2m2026-07-16T03:01:41.783758Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Keyboard bindings:
+[2m2026-07-16T03:01:41.783769Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+Q          - CloseWindow (Close window)
+[2m2026-07-16T03:01:41.783779Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+H          - PrintHelp (Print help)
+[2m2026-07-16T03:01:41.783789Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Shift+F          - ToggleAnimatedFillColor (Toggle animated fill color)
+[2m2026-07-16T03:01:41.783799Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+F          - ToggleFullscreen (Toggle fullscreen)
+[2m2026-07-16T03:01:41.783808Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+D          - ToggleDecorations (Toggle decorations)
+[2m2026-07-16T03:01:41.783817Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+L          - CycleCursorGrab (Cycle through cursor grab mode)
+[2m2026-07-16T03:01:41.783826Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+P          - ToggleResizeIncrements (Use resize increments when resizing window)
+[2m2026-07-16T03:01:41.783836Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+R          - ToggleResizable (Toggle window resizable state)
+[2m2026-07-16T03:01:41.783845Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+R          - RequestResize (Request a resize)
+[2m2026-07-16T03:01:41.783854Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Shift+R          - ToggleContinuousRedraw (Toggle continuous redraw)
+[2m2026-07-16T03:01:41.783863Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+Ctrl+M          - DumpMonitors (Dump monitor information)
+[2m2026-07-16T03:01:41.783872Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+M          - ToggleMaximize (Maximize)
+[2m2026-07-16T03:01:41.783880Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+M          - Minimize (Minimize)
+[2m2026-07-16T03:01:41.783890Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+N          - CreateNewWindow (Create new window)
+[2m2026-07-16T03:01:41.783901Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+C          - NextCursor (Advance the cursor to the next value)
+[2m2026-07-16T03:01:41.783920Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+C          - NextCustomCursor (Advance custom cursor to the next value)
+[2m2026-07-16T03:01:41.783929Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+Z          - ToggleCursorVisibility (Hide cursor)
+[2m2026-07-16T03:01:41.783938Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m K          - SetTheme(None) (Change to the system theme)
+[2m2026-07-16T03:01:41.783968Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Super+K          - SetTheme(Some(Light)) (Change to a light theme)
+[2m2026-07-16T03:01:41.783980Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+K          - SetTheme(Some(Dark)) (Change to a dark theme)
+[2m2026-07-16T03:01:41.783989Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+S          - EmitSurfaceSize (Periodically print the surface size)
+[2m2026-07-16T03:01:41.783998Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+S          - Message (Prints a message through a user wake up)
+[2m2026-07-16T03:01:41.784006Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Mouse bindings:
+[2m2026-07-16T03:01:41.784015Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Alt+LMB        - DragResizeWindow (Start window drag-resize)
+[2m2026-07-16T03:01:41.784024Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+LMB        - DragWindow (Start window drag)
+[2m2026-07-16T03:01:41.784031Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Ctrl+RMB        - ShowWindowMenu (Show window menu)
+[2m2026-07-16T03:01:41.784041Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:41.784063Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Window=187650981439552 changed scale to 1
+[2m2026-07-16T03:01:41.801773Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Window=187650981439552 focused
+[2m2026-07-16T03:01:41.801795Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Modifiers changed to ModifiersState(0x0)
+[2m2026-07-16T03:01:41.801806Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 800, height: 600 }
+[2m2026-07-16T03:01:42.775776Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:43.784180Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:44.789425Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:45.789619Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:46.794802Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:47.799988Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:48.805143Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:49.738597Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187650981439552
+[2m2026-07-16T03:01:49.738658Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:49.738681Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 500, height: 500 }
+[2m2026-07-16T03:01:49.795052Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 517, height: 517 }
+[2m2026-07-16T03:01:49.806163Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:49.850794Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 534, height: 534 }
+[2m2026-07-16T03:01:49.906022Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 551, height: 551 }
+[2m2026-07-16T03:01:49.963385Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 568, height: 568 }
+[2m2026-07-16T03:01:50.020641Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 585, height: 585 }
+[2m2026-07-16T03:01:50.078139Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 602, height: 602 }
+[2m2026-07-16T03:01:50.132432Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 619, height: 619 }
+[2m2026-07-16T03:01:50.185627Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 636, height: 636 }
+[2m2026-07-16T03:01:50.242101Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 653, height: 653 }
+[2m2026-07-16T03:01:50.298697Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 670, height: 670 }
+[2m2026-07-16T03:01:50.356033Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 687, height: 687 }
+[2m2026-07-16T03:01:50.412918Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 704, height: 704 }
+[2m2026-07-16T03:01:50.472353Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 721, height: 721 }
+[2m2026-07-16T03:01:50.527864Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 738, height: 738 }
+[2m2026-07-16T03:01:50.589128Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 755, height: 755 }
+[2m2026-07-16T03:01:50.639086Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 772, height: 772 }
+[2m2026-07-16T03:01:50.690429Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 789, height: 789 }
+[2m2026-07-16T03:01:50.744933Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 806, height: 806 }
+[2m2026-07-16T03:01:50.744980Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 806, height: 800 }
+[2m2026-07-16T03:01:50.767011Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:50.807735Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:50.807780Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 823, height: 823 }
+[2m2026-07-16T03:01:50.807800Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 823, height: 800 }
+[2m2026-07-16T03:01:50.830813Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:50.855848Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 840, height: 840 }
+[2m2026-07-16T03:01:50.855873Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 840, height: 800 }
+[2m2026-07-16T03:01:50.878487Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:50.910455Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 857, height: 857 }
+[2m2026-07-16T03:01:50.910491Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 857, height: 800 }
+[2m2026-07-16T03:01:50.933798Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:50.974636Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 874, height: 874 }
+[2m2026-07-16T03:01:50.974705Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 874, height: 800 }
+[2m2026-07-16T03:01:50.999279Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.023798Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 891, height: 891 }
+[2m2026-07-16T03:01:51.023855Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 891, height: 800 }
+[2m2026-07-16T03:01:51.047803Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.073397Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 908, height: 908 }
+[2m2026-07-16T03:01:51.073436Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 908, height: 800 }
+[2m2026-07-16T03:01:51.098238Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.139556Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 920, height: 920 }
+[2m2026-07-16T03:01:51.139592Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 920, height: 800 }
+[2m2026-07-16T03:01:51.165709Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.189522Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 903, height: 903 }
+[2m2026-07-16T03:01:51.189584Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 903, height: 800 }
+[2m2026-07-16T03:01:51.215195Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.256834Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 886, height: 886 }
+[2m2026-07-16T03:01:51.256913Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 886, height: 800 }
+[2m2026-07-16T03:01:51.281447Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.307567Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 869, height: 869 }
+[2m2026-07-16T03:01:51.307622Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 869, height: 800 }
+[2m2026-07-16T03:01:51.331684Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.376213Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 852, height: 852 }
+[2m2026-07-16T03:01:51.376259Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 852, height: 800 }
+[2m2026-07-16T03:01:51.399639Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.424632Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 835, height: 835 }
+[2m2026-07-16T03:01:51.424675Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 835, height: 800 }
+[2m2026-07-16T03:01:51.446989Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.473271Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 818, height: 818 }
+[2m2026-07-16T03:01:51.473309Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 818, height: 800 }
+[2m2026-07-16T03:01:51.495666Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.526528Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 801, height: 801 }
+[2m2026-07-16T03:01:51.526573Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 801, height: 800 }
+[2m2026-07-16T03:01:51.548469Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:51.589403Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 784, height: 784 }
+[2m2026-07-16T03:01:51.639301Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 767, height: 767 }
+[2m2026-07-16T03:01:51.694790Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 750, height: 750 }
+[2m2026-07-16T03:01:51.755862Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 733, height: 733 }
+[2m2026-07-16T03:01:51.806625Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 716, height: 716 }
+[2m2026-07-16T03:01:51.824538Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:51.863093Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 699, height: 699 }
+[2m2026-07-16T03:01:51.915241Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 682, height: 682 }
+[2m2026-07-16T03:01:51.971818Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 665, height: 665 }
+[2m2026-07-16T03:01:52.024326Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 648, height: 648 }
+[2m2026-07-16T03:01:52.081291Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187650981439552
+[2m2026-07-16T03:01:52.081329Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:52.081346Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 631, height: 631 }
+[2m2026-07-16T03:01:52.137619Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 614, height: 614 }
+[2m2026-07-16T03:01:52.194344Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 597, height: 597 }
+[2m2026-07-16T03:01:52.250909Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 580, height: 580 }
+[2m2026-07-16T03:01:52.307913Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 563, height: 563 }
+[2m2026-07-16T03:01:52.364558Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 546, height: 546 }
+[2m2026-07-16T03:01:52.421264Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 529, height: 529 }
+[2m2026-07-16T03:01:52.478193Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 512, height: 512 }
+[2m2026-07-16T03:01:52.536653Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 700, height: 700 }
+[2m2026-07-16T03:01:52.562720Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 708, height: 708 }
+[2m2026-07-16T03:01:52.605888Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 700, height: 700 }
+[2m2026-07-16T03:01:52.630572Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187650981439552
+[2m2026-07-16T03:01:52.641169Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:52.641206Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 500, height: 500 }
+[2m2026-07-16T03:01:52.687795Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 517, height: 517 }
+[2m2026-07-16T03:01:52.744613Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 534, height: 534 }
+[2m2026-07-16T03:01:52.800375Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 551, height: 551 }
+[2m2026-07-16T03:01:52.814173Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:52.857103Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 568, height: 568 }
+[2m2026-07-16T03:01:52.913807Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 585, height: 585 }
+[2m2026-07-16T03:01:52.971010Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 602, height: 602 }
+[2m2026-07-16T03:01:53.023651Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 619, height: 619 }
+[2m2026-07-16T03:01:53.080661Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 636, height: 636 }
+[2m2026-07-16T03:01:53.137196Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 653, height: 653 }
+[2m2026-07-16T03:01:53.194196Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 670, height: 670 }
+[2m2026-07-16T03:01:53.251001Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 687, height: 687 }
+[2m2026-07-16T03:01:53.308004Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 704, height: 704 }
+[2m2026-07-16T03:01:53.364605Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 721, height: 721 }
+[2m2026-07-16T03:01:53.424463Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 738, height: 738 }
+[2m2026-07-16T03:01:53.477580Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 755, height: 755 }
+[2m2026-07-16T03:01:53.532090Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 772, height: 772 }
+[2m2026-07-16T03:01:53.591487Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 789, height: 789 }
+[2m2026-07-16T03:01:53.641464Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 806, height: 806 }
+[2m2026-07-16T03:01:53.641514Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 806, height: 800 }
+[2m2026-07-16T03:01:53.663363Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:53.698091Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 823, height: 823 }
+[2m2026-07-16T03:01:53.698126Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 823, height: 800 }
+[2m2026-07-16T03:01:53.721053Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:53.758424Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 840, height: 840 }
+[2m2026-07-16T03:01:53.758457Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 840, height: 800 }
+[2m2026-07-16T03:01:53.781724Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:53.811472Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 857, height: 857 }
+[2m2026-07-16T03:01:53.811503Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 857, height: 800 }
+[2m2026-07-16T03:01:53.835062Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:53.835084Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:53.875736Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 874, height: 874 }
+[2m2026-07-16T03:01:53.875792Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 874, height: 800 }
+[2m2026-07-16T03:01:53.900043Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:53.925184Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 891, height: 891 }
+[2m2026-07-16T03:01:53.925225Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 891, height: 800 }
+[2m2026-07-16T03:01:53.949827Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:53.979736Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 908, height: 908 }
+[2m2026-07-16T03:01:53.979765Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 908, height: 800 }
+[2m2026-07-16T03:01:54.004486Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.041895Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 920, height: 920 }
+[2m2026-07-16T03:01:54.041946Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 920, height: 800 }
+[2m2026-07-16T03:01:54.066544Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.092106Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 903, height: 903 }
+[2m2026-07-16T03:01:54.092137Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 903, height: 800 }
+[2m2026-07-16T03:01:54.116608Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.159788Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 886, height: 886 }
+[2m2026-07-16T03:01:54.159815Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 886, height: 800 }
+[2m2026-07-16T03:01:54.184703Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.207652Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 869, height: 869 }
+[2m2026-07-16T03:01:54.207681Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 869, height: 800 }
+[2m2026-07-16T03:01:54.231358Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.261036Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 852, height: 852 }
+[2m2026-07-16T03:01:54.261071Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 852, height: 800 }
+[2m2026-07-16T03:01:54.284469Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.326646Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 835, height: 835 }
+[2m2026-07-16T03:01:54.326701Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 835, height: 800 }
+[2m2026-07-16T03:01:54.350304Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.375120Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 818, height: 818 }
+[2m2026-07-16T03:01:54.375153Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 818, height: 800 }
+[2m2026-07-16T03:01:54.397302Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.431310Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 801, height: 801 }
+[2m2026-07-16T03:01:54.431333Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 801, height: 800 }
+[2m2026-07-16T03:01:54.453400Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.492430Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 784, height: 784 }
+[2m2026-07-16T03:01:54.544308Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 767, height: 767 }
+[2m2026-07-16T03:01:54.600982Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 750, height: 750 }
+[2m2026-07-16T03:01:54.658276Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 733, height: 733 }
+[2m2026-07-16T03:01:54.714040Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 716, height: 716 }
+[2m2026-07-16T03:01:54.770127Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 699, height: 699 }
+[2m2026-07-16T03:01:54.817054Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:54.826930Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 682, height: 682 }
+[2m2026-07-16T03:01:54.883816Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 665, height: 665 }
+[2m2026-07-16T03:01:54.940839Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 648, height: 648 }
+[2m2026-07-16T03:01:54.998216Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187650981439552
+[2m2026-07-16T03:01:54.998289Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:54.998311Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 631, height: 631 }
+[2m2026-07-16T03:01:55.053580Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 614, height: 614 }
+[2m2026-07-16T03:01:55.110368Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 597, height: 597 }
+[2m2026-07-16T03:01:55.166996Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 580, height: 580 }
+[2m2026-07-16T03:01:55.223824Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 563, height: 563 }
+[2m2026-07-16T03:01:55.278864Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 546, height: 546 }
+[2m2026-07-16T03:01:55.335438Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 529, height: 529 }
+[2m2026-07-16T03:01:55.391910Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 512, height: 512 }
+[2m2026-07-16T03:01:55.449617Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 700, height: 700 }
+[2m2026-07-16T03:01:55.472778Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 708, height: 708 }
+[2m2026-07-16T03:01:55.492069Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 700, height: 700 }
+[2m2026-07-16T03:01:55.529892Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187650981439552
+[2m2026-07-16T03:01:55.532145Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:55.532188Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 500, height: 500 }
+[2m2026-07-16T03:01:55.586404Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 517, height: 517 }
+[2m2026-07-16T03:01:55.643113Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 534, height: 534 }
+[2m2026-07-16T03:01:55.699537Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 551, height: 551 }
+[2m2026-07-16T03:01:55.756221Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 568, height: 568 }
+[2m2026-07-16T03:01:55.813035Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 585, height: 585 }
+[2m2026-07-16T03:01:55.829082Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:55.869665Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 602, height: 602 }
+[2m2026-07-16T03:01:55.926092Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 619, height: 619 }
+[2m2026-07-16T03:01:55.983036Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 636, height: 636 }
+[2m2026-07-16T03:01:56.039909Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 653, height: 653 }
+[2m2026-07-16T03:01:56.098974Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 670, height: 670 }
+[2m2026-07-16T03:01:56.153247Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 687, height: 687 }
+[2m2026-07-16T03:01:56.209914Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 704, height: 704 }
+[2m2026-07-16T03:01:56.264556Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 721, height: 721 }
+[2m2026-07-16T03:01:56.321408Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 738, height: 738 }
+[2m2026-07-16T03:01:56.382508Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 755, height: 755 }
+[2m2026-07-16T03:01:56.435764Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 772, height: 772 }
+[2m2026-07-16T03:01:56.500860Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 789, height: 789 }
+[2m2026-07-16T03:01:56.549883Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 806, height: 806 }
+[2m2026-07-16T03:01:56.549939Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 806, height: 800 }
+[2m2026-07-16T03:01:56.572373Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.603137Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 823, height: 823 }
+[2m2026-07-16T03:01:56.603197Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 823, height: 800 }
+[2m2026-07-16T03:01:56.626075Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.667460Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 840, height: 840 }
+[2m2026-07-16T03:01:56.667524Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 840, height: 800 }
+[2m2026-07-16T03:01:56.690783Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.736062Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 857, height: 857 }
+[2m2026-07-16T03:01:56.736119Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 857, height: 800 }
+[2m2026-07-16T03:01:56.760189Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.784913Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 874, height: 874 }
+[2m2026-07-16T03:01:56.784969Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 874, height: 800 }
+[2m2026-07-16T03:01:56.809320Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.823331Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:56.833940Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 891, height: 891 }
+[2m2026-07-16T03:01:56.833993Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 891, height: 800 }
+[2m2026-07-16T03:01:56.858425Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.901858Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 908, height: 908 }
+[2m2026-07-16T03:01:56.901931Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 908, height: 800 }
+[2m2026-07-16T03:01:56.926945Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:56.950045Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 920, height: 920 }
+[2m2026-07-16T03:01:56.950098Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 920, height: 800 }
+[2m2026-07-16T03:01:56.975245Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.019441Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 903, height: 903 }
+[2m2026-07-16T03:01:57.019495Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 903, height: 800 }
+[2m2026-07-16T03:01:57.045307Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.067840Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 886, height: 886 }
+[2m2026-07-16T03:01:57.067881Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 886, height: 800 }
+[2m2026-07-16T03:01:57.092529Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.116916Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 869, height: 869 }
+[2m2026-07-16T03:01:57.116964Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 869, height: 800 }
+[2m2026-07-16T03:01:57.140818Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.169207Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 852, height: 852 }
+[2m2026-07-16T03:01:57.169238Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 852, height: 800 }
+[2m2026-07-16T03:01:57.192978Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.233538Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 835, height: 835 }
+[2m2026-07-16T03:01:57.233592Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 835, height: 800 }
+[2m2026-07-16T03:01:57.256754Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.283128Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 818, height: 818 }
+[2m2026-07-16T03:01:57.283175Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 818, height: 800 }
+[2m2026-07-16T03:01:57.305183Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.339580Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 801, height: 801 }
+[2m2026-07-16T03:01:57.339613Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 801, height: 800 }
+[2m2026-07-16T03:01:57.361964Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.399216Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 784, height: 784 }
+[2m2026-07-16T03:01:57.452271Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 767, height: 767 }
+[2m2026-07-16T03:01:57.504996Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 750, height: 750 }
+[2m2026-07-16T03:01:57.567499Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 733, height: 733 }
+[2m2026-07-16T03:01:57.615555Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 716, height: 716 }
+[2m2026-07-16T03:01:57.671991Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 699, height: 699 }
+[2m2026-07-16T03:01:57.728358Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 682, height: 682 }
+[2m2026-07-16T03:01:57.785157Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 665, height: 665 }
+[2m2026-07-16T03:01:57.828386Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:57.841505Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 648, height: 648 }
+[2m2026-07-16T03:01:57.898605Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Pointer left Window=187650981439552
+[2m2026-07-16T03:01:57.898658Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Moved pointer to PhysicalPosition { x: 640.0, y: 400.0 }
+[2m2026-07-16T03:01:57.898676Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 631, height: 631 }
+[2m2026-07-16T03:01:57.954908Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 614, height: 614 }
+[2m2026-07-16T03:01:58.011391Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 597, height: 597 }
+[2m2026-07-16T03:01:58.065397Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 580, height: 580 }
+[2m2026-07-16T03:01:58.117817Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 563, height: 563 }
+[2m2026-07-16T03:01:58.174590Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 546, height: 546 }
+[2m2026-07-16T03:01:58.231921Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 529, height: 529 }
+[2m2026-07-16T03:01:58.289161Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 512, height: 512 }
+[2m2026-07-16T03:01:58.341938Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 700, height: 700 }
+[2m2026-07-16T03:01:58.365152Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 708, height: 708 }
+[2m2026-07-16T03:01:58.383617Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 700, height: 700 }
+[2m2026-07-16T03:01:58.402014Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m Surface resized to PhysicalSize { width: 708, height: 708 }
+[2m2026-07-16T03:01:58.834241Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
+[2m2026-07-16T03:01:59.836866Z[0m [32m INFO[0m [2mapplication[0m[2m:[0m User wake up
