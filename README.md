@@ -63,3 +63,11 @@ Still open from the v2 notes: exact-duplicate `SurfaceResized` deliveries are no
 ## Re-verified on `master` after the merge (2026-07-17)
 
 PR #1 merged 2026-07-16; `master` sits one commit past the merge (`be71004`, cursor positioning on Wayland, no event-loop changes). Probe re-run at `be71004` with the same driver and gtk4-only build: survives the full ramp, zero incoherent redraws across 6,260,000, 206 size deliveries (`ramp-probe-be71004-app.log`). The pacing observation above is unchanged on `master`: the end-of-cycle dispatch still fires whenever the request flag is set, and `FrameClockState::Received` is still write-only.
+
+## Pacing fixed upstream at `e501ece` (2026-07-20)
+
+The observation above was filed as [winit-gtk4 #2](https://github.com/tauri-apps/winit-gtk4/issues/2) and fixed the same week (`e501ece`, "fix(gtk4): pace redraws with frame clock", closed the issue). The gate is now read: `UnownedWindow::take_redraw_requested()` wraps the raw flag take, requires `FrameClockState::Received` before dispatching, and clears it back to `None` on delivery, so each redraw costs one clock tick. `WindowRequests::take_redraw_requested` drops to private, and a window with no frame clock falls back to the unpaced take, which keeps an unrealized window from stalling.
+
+Both heads were re-measured here on the same machine, same driver, same gtk4-only build, X11 under Xvfb with no WM: the probe logs 5,670,800 redraws at `be71004` (`ramp-probe-be71004-2026-07-20-app.log`) and stops just past 1,000 at `e501ece` across three runs (`ramp-probe-e501ece-r1..r3-app.log`), which is the rate the pre-rework frame-clock path produced. Zero incoherent redraws at both heads, 206 to 213 size deliveries per run, so the coalescing fix from `268efbf` is intact. The stock `application` example survives the ramp 3 of 3 runs at the fix (`ramp-app-e501ece-r1..r3-app.log`).
+
+Still open from the v2 notes, and unchanged by this fix: exact-duplicate `SurfaceResized` deliveries are not coalesced, and `surface_size()` returns the live GTK size rather than the last delivered one.
